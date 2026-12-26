@@ -17,6 +17,10 @@ export const projects = [
     description: 'A computer that performs computations by manipulating Rubik’s cubes.',
     links: [
       {
+        label: 'Read the SIGHORSE article',
+        href: 'https://sig.horse/2025/#qter'
+      },
+      {
         label: 'Project website',
         href: 'https://qter.dev/'
       },
@@ -111,6 +115,10 @@ export const projects = [
     description: 'A hand-bound collaborative journal of creative work from summer 2025.',
     links: [
       {
+        label: 'Read the 2025 journal',
+        href: 'https://sig.horse/2025/'
+      },
+      {
         label: 'Read about SIGHORSE',
         href: 'https://blog.purduehackers.com/posts/sighorse'
       }
@@ -132,6 +140,10 @@ export const projects = [
     description:
       'A neural network trained on human games of 2048. Visitors use a joystick to disrupt the game and see how it recovers.',
     links: [
+      {
+        label: 'Read the SIGHORSE article',
+        href: 'https://sig.horse/2025/#2048'
+      },
       {
         label: 'µgrant',
         href: 'https://grants.purduehackers.com/projects/2048'
