@@ -5,7 +5,32 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
-const canonical = new URL(Astro.url.pathname, 'https://spill.purduehackers.com');
+const canonical = 'https://spill.purduehackers.com/';
+import { projects } from '../data/projects';
+const collection = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: title,
+  description,
+  url: canonical,
+  publisher: {
+    '@type': 'Organization',
+    '@id': 'https://www.purduehackers.com/#organization',
+    name: 'Purdue Hackers',
+    url: 'https://www.purduehackers.com/',
+  },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: projects.length,
+    itemListElement: projects.map((entry, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: entry.title,
+      description: entry.description,
+      url: new URL(`#${entry.id}`, canonical).href,
+    })),
+  },
+};
 import '@/styles/global.css';
 import { ClientRouter } from 'astro:transitions';
 import { Image } from 'astro:assets';
@@ -37,6 +62,9 @@ import coffee89 from '@/assets/img/coffee/89.png';
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
 
+    <meta property="og:image:alt" content="spill ≋" />
+    <meta name="twitter:card" content="summary" />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(collection).replace(/</g, '\\u003c')} />
     <ClientRouter />
   </head>
   <body>

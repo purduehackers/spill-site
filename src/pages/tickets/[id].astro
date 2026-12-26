@@ -15,7 +15,7 @@ const imageUrl = `${import.meta.env.PUBLIC_ENDPOINT}/tickets/${id}.png`;
   title="join me at spill 2025 ≋"
   description="a one way ticket to a three hour creative-technical student showcase. only here for three hours and then never again"
 >
-  <head>
+  <Fragment slot="head">
     <meta property="og:title" content="join me at spill 2025 ≋" />
     <meta property="og:description" content="a one way ticket to a three hour creative-technical student showcase. only here for three hours and then never again" />
     <meta property="og:image" content={imageUrl} />
@@ -26,7 +26,7 @@ const imageUrl = `${import.meta.env.PUBLIC_ENDPOINT}/tickets/${id}.png`;
     <meta name="twitter:title" content="join me at spill 2025 ≋" />
     <meta name="twitter:description" content="a one way ticket to a three hour creative-technical student showcase. only here for three hours and then never again" />
     <meta name="twitter:image" content={imageUrl} />
-  </head>
+  </Fragment>
 
   <main class="min-h-screen flex flex-col items-center justify-start px-4 py-16">
     <div class="flex flex-col items-center gap-8 max-w-2xl w-full">
