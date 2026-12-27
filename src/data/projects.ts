@@ -18,7 +18,7 @@ export const projects = [
     links: [
       {
         label: 'Read the SIGHORSE article',
-        href: 'https://sig.horse/2025/#qter'
+        href: 'https://sig.horse/2025-postlaunch/book.pdf#page=209'
       },
       {
         label: 'Project website',
@@ -26,7 +26,7 @@ export const projects = [
       },
       {
         label: 'µgrant',
-        href: 'https://grants.purduehackers.com/projects/qter'
+        href: 'https://grants.purduehackers.com/#projects'
       }
     ]
   },
@@ -43,7 +43,7 @@ export const projects = [
       },
       {
         label: 'µgrant',
-        href: 'https://grants.purduehackers.com/projects/beacons'
+        href: 'https://grants.purduehackers.com/#projects'
       }
     ]
   },
@@ -116,7 +116,7 @@ export const projects = [
     links: [
       {
         label: 'Read the 2025 journal',
-        href: 'https://sig.horse/2025/'
+        href: 'https://sig.horse/'
       },
       {
         label: 'Read about SIGHORSE',
@@ -142,11 +142,11 @@ export const projects = [
     links: [
       {
         label: 'Read the SIGHORSE article',
-        href: 'https://sig.horse/2025/#2048'
+        href: 'https://sig.horse/2025-postlaunch/book.pdf#page=15'
       },
       {
         label: 'µgrant',
-        href: 'https://grants.purduehackers.com/projects/2048'
+        href: 'https://grants.purduehackers.com/#projects'
       }
     ]
   },
@@ -160,7 +160,7 @@ export const projects = [
     links: [
       {
         label: 'µgrant',
-        href: 'https://grants.purduehackers.com/projects/poas'
+        href: 'https://grants.purduehackers.com/#projects'
       }
     ]
   },
@@ -222,7 +222,7 @@ export const projects = [
     links: [
       {
         label: 'µgrant',
-        href: 'https://grants.purduehackers.com/projects/chair'
+        href: 'https://grants.purduehackers.com/#projects'
       }
     ]
   },
@@ -235,7 +235,7 @@ export const projects = [
     links: [
       {
         label: 'µgrant',
-        href: 'https://grants.purduehackers.com/projects/wwlb'
+        href: 'https://grants.purduehackers.com/#projects'
       }
     ]
   },
